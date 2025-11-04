@@ -1,0 +1,13 @@
+{
+  "name": "Lacerations",
+  "category": "tfc:life_is_precious",
+  "icon": "tfcsurvive:textures/mob_effect/laceration.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "When you get attacked by a mob with slashing or piercing damage, you get Lacerations I. This will slowly bleed your health until you are dead or it expires. Being attacked more while you have Lacerations will increase the attack damage received and increase the Lacerations amplifier on you, up to IV. You can stop Lacerations with bandages."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 1
+}

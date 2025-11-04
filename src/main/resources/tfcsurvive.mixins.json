@@ -1,0 +1,23 @@
+{
+  "required": true,
+  "package": "com.lumintorious.tfcsurvive.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "AnimalPanicMixin",
+    "BehaviourMixin",
+    "FoodDataMixin",
+    "LivingEntityMixin",
+    "PlayerMixin",
+    "PreyAIMixin"
+  ],
+  "client": [
+    "LocalPlayerMixin",
+    "MobEffectUtilMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

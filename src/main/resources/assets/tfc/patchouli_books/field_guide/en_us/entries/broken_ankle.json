@@ -1,0 +1,17 @@
+{
+  "name": "Broken Ankle",
+  "category": "tfc:life_is_precious",
+  "icon": "tfcsurvive:textures/mob_effect/broken_ankle.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Because life is precious, you will normally not die from one instance of falling from a high place. However, falling from a high place will give you Broken Ankles"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Once you have Broken Ankles, you are no longer protected from dying from falling damage. Either be careful while your ankles are broken, or try treating them with a gypsum cast"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 1
+}

@@ -1,0 +1,44 @@
+{
+  "item.tfcsurvive.bandage": "Bandage",
+  "item.tfcsurvive.alcohol_bandage": "Alcohol Bandage",
+
+  "effect.tfcsurvive.broken_ankle": "Broken Ankle",
+  "tooltip.effect.tfcsurvive.broken_ankle.start": "You feel pain in your ankles",
+  "tooltip.effect.tfcsurvive.broken_ankle.worsen": "You feel your ankle pain shooting and spreading",
+  "tooltip.effect.tfcsurvive.broken_ankle.end": "Your ankles don't hurt anymore",
+
+  "effect.tfcsurvive.laceration": "Laceration",
+  "tooltip.effect.tfcsurvive.laceration.start": "You are bleeding",
+  "tooltip.effect.tfcsurvive.laceration.worsen": "Your wounds are bleeding more profusely",
+  "tooltip.effect.tfcsurvive.laceration.end": "You are not bleeding anymore",
+
+  "effect.tfcsurvive.bruising": "Bruising",
+  "tooltip.effect.tfcsurvive.bruising.start": "You've been bruised",
+  "tooltip.effect.tfcsurvive.bruising.worsen": "You've been bruised",
+  "tooltip.effect.tfcsurvive.bruising.end": "You are not bruised anymore",
+
+  "effect.tfcsurvive.infection_risk": "Infection Risk",
+  "tooltip.effect.tfcsurvive.infection_risk.start": "You are at an infection risk",
+  "tooltip.effect.tfcsurvive.infection_risk.worsen": "Your risk of infection is higher",
+  "tooltip.effect.tfcsurvive.infection_risk.end": "Infection risk disappeared",
+
+  "effect.tfcsurvive.infection": "Infection",
+  "tooltip.effect.tfcsurvive.infection.start": "You have an infection",
+  "tooltip.effect.tfcsurvive.infection.worsen": "Your infection is worsening",
+  "tooltip.effect.tfcsurvive.infection.end": "You're not longer infected",
+
+  "effect.tfcsurvive.headache": "Headache",
+  "tooltip.effect.tfcsurvive.headache.start": "Your feel a headache coming",
+  "tooltip.effect.tfcsurvive.headache.worsen": "Your head hurts more and more",
+  "tooltip.effect.tfcsurvive.headache.end": "Your head doesn't hurt anymore",
+
+  "effect.tfcsurvive.starvation": "Starvation",
+  "tooltip.effect.tfcsurvive.starvation.start": "You are about to starve",
+  "tooltip.effect.tfcsurvive.starvation.worsen": "Your hunger is unbearable",
+  "tooltip.effect.tfcsurvive.starvation.end": "You feel more satiated now",
+
+  "effect.tfcsurvive.dehydration": "Dehydration",
+  "tooltip.effect.tfcsurvive.dehydration.start": "You feel extremely thirsty",
+  "tooltip.effect.tfcsurvive.dehydration.worsen": "Your thirst is unbearable",
+  "tooltip.effect.tfcsurvive.dehydration.end": "You no longer feel thirsty"
+}

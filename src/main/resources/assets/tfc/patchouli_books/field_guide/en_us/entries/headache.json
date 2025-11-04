@@ -1,0 +1,17 @@
+{
+  "name": "Headache",
+  "category": "tfc:life_is_precious",
+  "icon": "tfcsurvive:textures/mob_effect/headache.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "When a block falls on your head or your head is stuck in a block, like in a collapse, you will get a Headache. Headaches drain your health and stop you from sprinting."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Treat headaches with a tea."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 1
+}

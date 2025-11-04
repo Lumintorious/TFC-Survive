@@ -1,0 +1,6 @@
+{
+  "message_id": "drain",
+  "exhaustion": 0.0,
+  "scaling": "never",
+  "effects": "hurt"
+}
